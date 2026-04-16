@@ -66,6 +66,8 @@ class _WebviewScreenState extends State<WebviewScreen> {
               iframeAllowFullscreen: true,
               supportZoom: false, // For native feel
               displayZoomControls: false,
+              verticalScrollBarEnabled: false,
+              horizontalScrollBarEnabled: false,
             ),
             pullToRefreshController: pullToRefreshController,
             onWebViewCreated: (controller) {
